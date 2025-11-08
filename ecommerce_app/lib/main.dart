@@ -42,7 +42,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       // 2. This removes the "Debug" banner
       debugShowCheckedModeBanner: false, 
-      title: 'Travel eCommerce App',
+      title: 'High-End Tech Gadgets Store',
       theme: ThemeData(
         primarySwatch: Colors.deepPurple,
       ),
